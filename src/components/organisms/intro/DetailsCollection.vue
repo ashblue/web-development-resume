@@ -24,7 +24,6 @@ export default {
     details: [
       new DetailLineData('Age', 'clock', 'fas', getBirthday()),
       new DetailLineData('Location', 'map-marker', 'fas', 'Denver'),
-      new DetailLineData('Phone', 'phone', 'fas', '<a href="tel:312-344-3792">312-344-3792</a>'),
       new DetailLineData('Email', 'envelope', 'fas', '<a href="mailto:ash@blueashes.com">ash@blueashes.com</a>'),
     ],
   }),
